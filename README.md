@@ -16,7 +16,7 @@ The project supports two operations:
 ## Technologies
 ### Programming Language: C
 ### Image Format: BMP
-###Concepts Used:
+### Concepts Used:
 1. Pointers
 2. File Handling
 3. Structures
