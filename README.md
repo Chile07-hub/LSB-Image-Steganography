@@ -6,9 +6,9 @@ The project supports two operations:
 2. Decoding: Extracts the hidden secret file from the stego image and reconstructs the original data.
 
 ## Features
-Encode secret files into BMP images.
-Decode and extract hidden files from stego images.
-Uses the Least Significant Bit (LSB) technique.
-Supports command-line arguments.
-Handles file operations using C file handling functions.
-Uses bitwise operations to embed and extract data.
+1.Encode secret files into BMP images.
+2.Decode and extract hidden files from stego images.
+3.Uses the Least Significant Bit (LSB) technique.
+4.Supports command-line arguments.
+5.Handles file operations using C file handling functions.
+6.Uses bitwise operations to embed and extract data.
