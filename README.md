@@ -14,9 +14,9 @@ The project supports two operations:
 6. Uses bitwise operations to embed and extract data.
 
 ## Technologies
-Programming Language: C
-Image Format: BMP
-Concepts Used:
+### Programming Language: C
+### Image Format: BMP
+###Concepts Used:
 1. Pointers
 2. File Handling
 3. Structures
@@ -25,7 +25,7 @@ Concepts Used:
 6. Command-Line Arguments
 
 ## Project Structure
-LSB-Image-Steganography/
+### LSB-Image-Steganography/
 1. test_encode.c       # Main function and operation selection
 2. encode.c            # Encoding implementation
 3. encode.h            # Encoding structure and function declarations
