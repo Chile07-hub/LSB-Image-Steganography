@@ -69,6 +69,8 @@ Use the following command to extract the hidden data:
 8. Handling command-line arguments.
 9. Developing encoding and decoding logic.
 
+## Author
+Chile Vasudev
 
 
 
