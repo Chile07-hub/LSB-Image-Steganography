@@ -42,6 +42,40 @@ LSB-Image-Steganography/
 ├── .gitignore          # Files excluded from Git
 └── README.md           # Project documentation
 
+## How to Run the Program
+
+### Encoding
+Use the following command to hide a secret file inside a BMP image:
+
+./steganography -e beautiful.bmp secret.txt stego.bmp
+
+### Decoding
+Use the following command to extract the hidden data:
+
+./steganography -d stego.bmp
+
+## Error Handling
+1. Invalid command-line arguments.
+2. Unsupported operation.
+3. Unable to open input or output files.
+4. Insufficient image capacity.
+5. Invalid or missing magic string.
+6. Memory allocation failure.
+7. File read or write failure.
+
+## Learning Outcomes
+1. Understanding the LSB image steganography technique.
+2. Working with BMP image files.
+3. Implementing bitwise data manipulation.
+4. Reading and writing binary files using C.
+5. Using pointers and structures.
+6. Managing memory dynamically.
+7. Implementing modular C programming.
+8. Handling command-line arguments.
+9. Developing encoding and decoding logic.
+
+
+
 
 
 
