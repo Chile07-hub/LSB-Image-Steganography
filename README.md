@@ -26,21 +26,16 @@ Concepts Used:
 
 ## Project Structure
 LSB-Image-Steganography/
-│
-├── test_encode.c       # Main function and operation selection
-│
-├── encode.c            # Encoding implementation
-├── encode.h            # Encoding structure and function declarations
-│
-├── decode.c            # Decoding implementation
-├── decode.h            # Decoding structure and function declarations
-│
-├── common.h            # Common definitions
-├── types.h             # User-defined data types and status enums
-│
-├── beautiful.bmp       # Sample input BMP image
-├── .gitignore          # Files excluded from Git
-└── README.md           # Project documentation
+1. test_encode.c       # Main function and operation selection
+2. encode.c            # Encoding implementation
+3. encode.h            # Encoding structure and function declarations
+4. decode.c            # Decoding implementation
+5. decode.h            # Decoding structure and function declarations
+6. common.h            # Common definitions
+7. types.h             # User-defined data types and status enums
+8. beautiful.bmp       # Sample input BMP image
+9. .gitignore          # Files excluded from Git
+10. README.md          # Project documentation
 
 ## How to Run the Program
 
