@@ -12,3 +12,43 @@ The project supports two operations:
 4. Supports command-line arguments.
 5. Handles file operations using C file handling functions.
 6. Uses bitwise operations to embed and extract data.
+
+## Technologies
+Programming Language: C
+Image Format: BMP
+Concepts Used:
+1. Pointers
+2. File Handling
+3. Structures
+4. Dynamic Memory Allocation
+5. Bitwise Operators
+6. Command-Line Arguments
+
+## Project Structure
+LSB-Image-Steganography/
+│
+├── test_encode.c       # Main function and operation selection
+│
+├── encode.c            # Encoding implementation
+├── encode.h            # Encoding structure and function declarations
+│
+├── decode.c            # Decoding implementation
+├── decode.h            # Decoding structure and function declarations
+│
+├── common.h            # Common definitions
+├── types.h             # User-defined data types and status enums
+│
+├── beautiful.bmp       # Sample input BMP image
+├── .gitignore          # Files excluded from Git
+└── README.md           # Project documentation
+
+
+
+
+
+
+
+
+
+
+
